@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 
 import Homepage from './pages/HomePage';
 import LoginPage from './pages/LoginPage';
-import SignupPage from './pages/SignupPage';
+import SignupPage from './pages/SignUpPage';
 import SettingsPage from './pages/SettingsPage'; 
 import ProfilePage from './pages/ProfilePage';
 
